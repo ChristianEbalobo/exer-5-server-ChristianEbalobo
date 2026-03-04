@@ -1,0 +1,24 @@
+{
+  "name": "ebalobo-cmsc-100-exer-5",
+  "version": "1.0.0",
+  "description": "Express JS server that accepts requests on these endpoints",
+  "homepage": "https://github.com/CMSC-100-2S-AY25-26/exer-5-servers-ChristianEbalobo#readme",
+  "bugs": {
+    "url": "https://github.com/CMSC-100-2S-AY25-26/exer-5-servers-ChristianEbalobo/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CMSC-100-2S-AY25-26/exer-5-servers-ChristianEbalobo.git"
+  },
+  "license": "ISC",
+  "author": "Christian Luis Malabanan Ebalobo",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "needle": "^3.3.1"
+  }
+}
